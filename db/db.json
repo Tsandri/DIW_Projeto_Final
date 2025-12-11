@@ -1,0 +1,86 @@
+{
+  "musicas": [
+    {
+      "id": "1",
+      "titulo": "Perfume",
+      "subtitulo": "Single",
+      "descricao_completa": "Uma canção sobre a atração pelo sagrado. A letra expressa o desejo de se aproximar de Deus...",
+      "imagem": "assets/images/perfume.avif",
+      "link_youtube": "https://www.youtube.com/embed/bPNr8Wr3qkk",
+      "destaque": true,
+      "letra": "Teu perfume me atrai, vou me aproximar..."
+    },
+    {
+      "id": "2",
+      "titulo": "Jardim",
+      "subtitulo": "Single",
+      "descricao_completa": "Este single é um chamado à reconciliação...",
+      "imagem": "assets/images/jardim.jpg",
+      "link_youtube": "https://www.youtube.com/embed/bCffspoAA6o",
+      "destaque": true,
+      "letra": "Senhor já posso ouvir a Tua voz..."
+    },
+    {
+      "id": "3",
+      "titulo": "Romanos 12",
+      "subtitulo": "Single",
+      "descricao_completa": "Inspirada no chamado bíblico de Romanos 12...",
+      "imagem": "assets/images/romanos.jpg",
+      "link_youtube": "https://www.youtube.com/embed/XNcBUpnAcCs",
+      "destaque": false,
+      "letra": "Não posso mais conter em mim..."
+    },
+    {
+      "id": "4",
+      "titulo": "Terra Seca",
+      "subtitulo": "EP Terra Seca",
+      "descricao_completa": "Um clamor da alma que anseia por Deus...",
+      "imagem": "assets/images/terraseca.jpg",
+      "link_youtube": "https://www.youtube.com/embed/49GbJ3VizfY",
+      "destaque": false,
+      "letra": "Somente em Ti construirei a minha casa..."
+    },
+    {
+      "id": "5",
+      "titulo": "Príncipe da Paz",
+      "subtitulo": "feat. Flavio Vitor Jr.",
+      "descricao_completa": "Uma música de adoração intensa...",
+      "imagem": "assets/images/principedapaz.jpg",
+      "link_youtube": "https://www.youtube.com/embed/bJaVIK6l-0Q",
+      "destaque": false,
+      "letra": "O Príncipe da Paz roubou minha paz..."
+    },
+    {
+      "titulo": "Musica Teste (Thunder Client)",
+      "subtitulo": "Teste de API",
+      "descricao_completa": "Música cadastrada via Thunder Client.",
+      "imagem": "assets/images/logo.png",
+      "link_youtube": "https://www.youtube.com/embed/12345",
+      "destaque": false,
+      "letra": "Letra de teste\nEstrofe 2",
+      "id": "10"
+    }
+  ],
+  "usuarios": [
+    {
+      "id": "1",
+      "login": "admin",
+      "senha": "123",
+      "nome": "Administrador do Sistema",
+      "email": "admin@fraternidade.com",
+      "admin": true,
+      "favoritos": [
+        "3"
+      ]
+    },
+    {
+      "id": "2",
+      "login": "user",
+      "senha": "123",
+      "nome": "Usuário Comum",
+      "email": "user@gmail.com",
+      "admin": false,
+      "favoritos": []
+    }
+  ]
+}

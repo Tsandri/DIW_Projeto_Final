@@ -1,0 +1,93 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    color: #444;
+    background-color: #ffffff;
+    line-height: 1.7;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Lato', sans-serif;
+    color: #222;
+}
+
+
+.logo {
+    width: 200px;
+    height: auto;
+}
+
+.main-nav-link {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #555;
+    font-weight: 800;
+}
+
+.hero-section {
+    background-color: #333;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('images/hero-background.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+
+.hero-section h1,
+.hero-section p {
+    color: #fff;
+}
+
+
+.about-image {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+}
+
+.about-text {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.music-section {
+    background-color: #f9f9f9;
+}
+
+.widget {
+    background-color: #f9f9f9;
+}
+
+.carousel-item {
+    transition: transform .6s ease-in-out;
+}
+
+.carousel-image {
+    max-height: 500px;
+    object-fit: cover;
+    filter: brightness(0.8);
+}
+
+#fotos-secundarias-container .card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+.carousel-caption h5,
+.carousel-caption p {
+    color: #FFFFFF;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.8);
+}
+
+.letra-formatada {
+    white-space: pre-line;
+    text-align: center;
+    font-size: 1.2rem;
+    line-height: 1.9;
+    
+    max-width: 600px;
+    margin: 0 auto;
+    
+    background-color: #f8f9fa;
+    padding: 25px;
+    border-radius: 8px;
+    border: 1px solid #eee;
+}

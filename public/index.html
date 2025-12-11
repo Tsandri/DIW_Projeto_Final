@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fraternidade SJP II</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="assets/css/styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="main-header border-bottom">
+        <div class="container d-flex justify-content-between align-items-center py-2">
+            <img src="assets/images/logo.png" alt="Logo Fraternidade SJP II" class="logo">
+           <nav id="main-nav">
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section text-white text-center py-5">
+            <div class="container">
+                <h1>Evangelizando através da música e do louvor</h1>
+                <p>Conheça o nosso trabalho e a nossa missão.</p>
+            </div>
+        </section>
+
+        <section id="destaques" class="container mt-5 mb-5">
+            <h2 class="text-center mb-4">Destaques</h2>
+            <div id="carouselDestaques" class="carousel slide shadow-lg rounded" data-bs-ride="carousel">
+                <div class="carousel-indicators" id="carousel-destaques-indicators">
+                </div>
+                
+                <div class="carousel-inner rounded" id="carousel-destaques-inner">
+                </div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselDestaques" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselDestaques" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </section>
+        <div class="container mt-5">
+            <div class="row">
+                <div class="col-md-8">
+                    
+                    <div class="input-group mb-4 shadow-sm">
+                        <span class="input-group-text bg-white border-end-0"><i class="bi bi-search"></i></span>
+                        <input type="text" id="campo-pesquisa" class="form-control border-start-0" placeholder="Pesquisar por título ou descrição...">
+                    </div>
+
+                    <section id="music" class="music-section p-4 rounded-3">
+                        <h2 class="mb-4 text-center">Músicas</h2>
+                        <div id="lista-musicas-dinamica" class="row g-4">    
+                        </div>
+                    </section>
+                </div>
+
+                <aside class="col-md-4 pt-5 pt-md-0">
+                    <section id="about" class="text-center mb-5">
+                        <h2>Nossa Missão</h2>
+                        <img src="assets/images/foto.avif" alt="Foto da banda Fraternidade São João Paulo II" class="about-image rounded-circle mb-3">
+                        <p class="lead about-text">A Fraternidade de São João Paulo II (FSJPII) tem como missão principal a salvação da juventude e a restauração das famílias, buscando evangelizar e transformar vidas através de missões, músicas, retiros, formações e outros dons da santidade. Com o carisma de Adoração e Reparação, nos doamos à Igreja e aos irmãos, no cumprimento do fim evangelizador, com um celebre e explícito para resgatar vidas e restaurá-las segundo a vontade de Deus.</p>
+                    </section>
+
+                    <div class="widget p-3 rounded-3 mb-4">
+                        <h3 class="h5 border-bottom pb-2 mb-3">Vídeo em Destaque</h3>
+                        <div class="ratio ratio-16x9">
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/bPNr8Wr3qkk?si=HUsrV18ajILm-7lt" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+                    </div>
+
+                    <div class="widget p-3 rounded-3">
+                        <h3 class="h5 border-bottom pb-2 mb-3">Próximos Eventos</h3>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item">28 OUT | Missa Acústica na Paróquia N. Sra. da Paz, Belo Horizonte</li>
+                            <li class="list-group-item">12 NOV | Adoração Jovem na Comunidade Canção Nova, Cachoeira Paulista</li>
+                            <li class="list-group-item">19 NOV | Grupo de Jovens na Arquidiocese de Porto Velho</li>
+                            <li class="list-group-item">18 DEZ | Vigília do Imaculado Coração no Santuário de Schoenstatt, Curitiba</li>
+                        </ul>
+                    </div>
+                </aside>
+            </div>
+        </div>
+
+        <section id="aluno-info" class="container mt-5 pt-5 border-top">
+            <div class="row">
+                <div class="col-md-8">
+                    <h4>Informações do Aluno</h4>
+                    <p>
+                        <strong>Nome:</strong>Fabrício da Trindade Sandri<br>
+                        <strong>Curso:</strong> Ciência da Computação <br>
+                        <strong>Email:</strong> fabricio.sandri@sga.pucminas.br <br>
+                        <strong>Matrícula:</strong> 897704
+                    </p>
+                    <p>Trabalho Prático 1 da disciplina de Desenvolvimento Web Front-End.</p>
+                </div>
+            </div>
+        </section>
+        </main>
+
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+        <div class="container">
+            <p class="mb-0">&copy; 2023 Fraternidade São João Paulo II. Todos os direitos reservados.</p>
+            <p class="mb-0">Sigam-nos nas redes sociais: Instagram - YouTube</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/scripts/app.js"></script>
+</body>
+</html>
